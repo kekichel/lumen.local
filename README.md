@@ -1,1 +1,1 @@
-# figmo
+# figma
