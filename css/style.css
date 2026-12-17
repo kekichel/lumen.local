@@ -199,7 +199,7 @@ main {
 .feedback__title {
   font-family: var(--main-font-family);
   font-size: 90px;
-  line-height: 92px;
+  line-height: 90px;
 }
 .feedback__main {
   width: auto;
@@ -208,6 +208,11 @@ main {
   display: flex;
   flex-direction: column;
   margin-left: 40px;
+  gap: 32px;
+}
+.form__item{
+  position: relative;
+  display: flex;
 }
 .form__elem.form__input {
   border: 4px solid var(--orange);
@@ -256,16 +261,16 @@ main {
   background-color: var(--button_active);
 }
 .input__svg {
-  position: relative;
-  left: 530.36px;
-  bottom: 56.2px;
-  right: 34.89px;
+  position: absolute;
+  left: 524.34px;
+  top: 14.17px;
+  padding: 14.89px;
 }
 .textarea__svg {
-  position: relative;
-  left: 530.36px;
-  bottom: 194px;
-  right: 34.89px;
+  position: absolute;
+  left: 524.34px;
+  top: 30px;
+  padding: 14.89px;
 }
 main .section{
   margin-bottom: 140px;
